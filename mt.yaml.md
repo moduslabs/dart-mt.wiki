@@ -8,7 +8,7 @@ The mt.yaml file provides hints for the mt tool.
 * production - what to do for production (compile, for example)
 * ignore - a list/array of directories to ignore
 
-For example (mt's mt.yaml file):
+### For example (mt's mt.yaml file):
 
 ```yaml
 package: mt
