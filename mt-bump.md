@@ -34,8 +34,9 @@ This would update the example version string to 2.0.0-rc1
 ```
 # mt help bump
 
-mt by Modus Create
-==================
+ ========================
+ == mt by Modus Create ==
+ ========================
 
 bump version numbers
 
@@ -45,6 +46,8 @@ Usage: mt bump [arguments]
 -m, --message        Message to add to CHANGELOG and for git commit
 -f, --[no-]fix       Update monorepo packages that refer to this (mt.yaml type package only)
 -c, --[no-]commit    Perform git commit, using message
+-p, --[no-]push      Perform git commit, using message, then do git push
 
 Run "mt help" to see global options.
+
 ```
