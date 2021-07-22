@@ -29,9 +29,18 @@ Available commands:
 Run "mt help <command>" for more information about a command.
 ```
 
-```
+## Synopsis
 
- mschwartz@yyz  ~/github/ModusCreate/dart-mt   main  tree ../dart-samples/RoboDomo -P '*.yaml|*.md'
+Consider the following source code tree, for ModusLabs' dart samples implementation of (parts of) its RoboDomo IoT application.
+
+Note that there are numerous pubspec.yaml files buried potentially several levels deep in the tree.
+
+If you want to work on pkg/debug, you might have to edit all the pubspec.yaml files throughout the tree to change from a pub.dev version number to a relative path to pkg/debug.  Once debug is published to pub.dev, you may want to re-edit all those pubspec.yaml files to convert from relative path to version again.  In fact, to publish anything to pub.dev, you cannot have relative links in your pubspec.yaml!
+
+This sort of issue means a LOT of editing and management of pubspec.yaml files and CHANGELOG.md files.  The mt command was conceived to help with the management of pubxpec.yaml and CHANGELOG.md files, publishing packages, git commits and pushes after a version change, and more!
+
+```
+# tree ../dart-samples/RoboDomo -P '*.yaml|*.md'
 ../dart-samples/RoboDomo
 ├── bravia-microservice
 │   ├── bin
