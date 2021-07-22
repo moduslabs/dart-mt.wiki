@@ -2,6 +2,9 @@ When you use mt bump, mt makes backups of files that it changes and writes to di
 
 The files are copied to a file with the name <filename>.bak, where <filename> might be pubspec.yaml (would become pubspec.yaml.bak).
 
+This command will recurse (if --recurse flag is set) and remove any .bak files in your source code tree.
+
+
 ```
 # mt help clean
 
