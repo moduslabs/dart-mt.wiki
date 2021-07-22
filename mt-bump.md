@@ -45,8 +45,8 @@ Usage: mt bump [arguments]
 -t, --type           [major, minor, patch (default), prerelease]
 -m, --message        Message to add to CHANGELOG and for git commit
 -f, --[no-]fix       Update monorepo packages that refer to this (mt.yaml type package only)
--c, --[no-]commit    Perform git commit, using message
--p, --[no-]push      Perform git commit, using message, then do git push
+-c, --[no-]commit    Perform git commit using message
+-p, --[no-]push      Perform git commit using message, then do git push
 
 Run "mt help" to see global options.
 
