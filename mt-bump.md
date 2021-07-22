@@ -5,7 +5,7 @@ Bumping a package version is a several step process, beyond the simple version s
 1) The version string is updated in the pubspec.yaml file
 2) A version entry is made in the CHANGELOG.md file.  If you do not provide a message on the command line, you will be prompted for one using your $EDITOR.
 3) Optionally git commit your work, using the supplied message as the commit message.
-    3a) Optionally push your work to its master git repository.
+>     3a) Optionally push your work to its master git repository.
 4) Optionally fix all the pubspec.yaml files in the monorepo subdirectories that refer to the updated package.
 
 Consider 1.2.3-rc1 as a version string to be operated on.
